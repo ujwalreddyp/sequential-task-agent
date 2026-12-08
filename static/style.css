@@ -1,0 +1,26 @@
+:root{--ink:#14213d;--paper:#f4f6f8;--line:#d9dee5;--up:#0f766e;--down:#b42318;--warn:#b7791f}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+.masthead{background:var(--ink);color:#fff;padding:2rem 0 1.6rem}
+.masthead h1{font-family:'IBM Plex Serif',serif;font-size:2rem;margin:0}
+.masthead p{margin:.3rem 0 0;color:#b8c2d6}
+.steps{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.steps li{padding:.55rem 0 .55rem 1rem;position:relative;color:#7a8599}
+.steps li::before{content:"";position:absolute;left:-7px;top:.95rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--line)}
+.steps li.run{color:var(--ink);font-weight:600}.steps li.run::before{border-color:var(--ink);background:var(--ink)}
+.steps li.done{color:var(--ink)}.steps li.done::before{background:var(--up);border-color:var(--up)}
+.steps li.fail{color:var(--down)}.steps li.fail::before{background:var(--down);border-color:var(--down)}
+.steps small{display:block;font-weight:400;color:#7a8599}
+.empty{border:1px dashed var(--line);padding:2rem;border-radius:6px;color:#5b667a}
+.panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1rem 1.2rem}
+.panel h2{font-size:.95rem;font-weight:600;margin-bottom:.8rem}
+.rec{background:#fff;border:1px solid var(--line);border-left:8px solid var(--ink);border-radius:6px;padding:1.2rem 1.4rem}
+.rec.Overweight{border-left-color:var(--up)}.rec.Underweight{border-left-color:var(--down)}.rec.Hold{border-left-color:var(--warn)}
+.rec .verdict{font-family:'IBM Plex Serif',serif;font-size:1.8rem}
+.tile{background:#fff;border:1px solid var(--line);border-radius:6px;padding:.7rem 1rem}
+.tile b{display:block;font-size:1.3rem}.tile span{font-size:.8rem;color:#5b667a}
+.gauge{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--up),var(--warn),var(--down));position:relative;margin:.5rem 0 1rem}
+.gauge i{position:absolute;top:-4px;width:4px;height:18px;background:var(--ink);border-radius:2px}
+.flag{display:inline-block;background:#fdecea;color:var(--down);border-radius:4px;padding:.15rem .5rem;margin:0 .3rem .3rem 0;font-size:.82rem}
+.flag.ok{background:#e6f4f1;color:var(--up)}
+.pos{color:var(--up)}.neg{color:var(--down)}
+@media (prefers-reduced-motion:no-preference){.steps li::before{transition:background .2s}}

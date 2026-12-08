@@ -1,0 +1,6 @@
+flask>=3.0
+groq>=0.11
+yfinance>=0.2.40
+pandas
+numpy
+python-dotenv
