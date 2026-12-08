@@ -1,0 +1,12 @@
+# Sequential Task Agent – Investment Analyst
+Pipeline (each step feeds the next): gather → validate → KPIs → peer benchmark → news sentiment (Groq) → trend/risk → report (Groq).
+
+## Run
+    python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
+    pip install -r requirements.txt
+    cp .env.example .env    # add your free key from console.groq.com
+    python app.py           # open http://127.0.0.1:5000
+
+Tickers use Yahoo Finance symbols (AAPL, MSFT, RELIANCE.NS, TCS.NS).
+Change the model with GROQ_MODEL (e.g. llama-3.1-8b-instant, openai/gpt-oss-20b).
+Educational use only; not investment advice.
